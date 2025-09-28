@@ -61,7 +61,7 @@ Enter your name: Alice
 Hello Alice
 ```
 
-**Temps d'exécution :** ~50ms (création thread pool + exécution + fermeture)
+**Temps d'exécution :** ~5ms (création thread pool + exécution + fermeture)
 
 **Version simple équivalente :**
 ```java
